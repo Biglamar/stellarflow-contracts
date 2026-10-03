@@ -6,6 +6,8 @@ Closure closes right before the test fn's closing brace.
 """
 import re, subprocess, sys
 
+import utils.transport
+import utils.session
 def find_fn_span(src, name):
     pat = re.compile(r'fn\s+' + re.escape(name) + r'\s*\(')
     m = pat.search(src)
